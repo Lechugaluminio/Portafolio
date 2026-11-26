@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kawchu — Daniel</title>
+  <meta name="description" content="Kawchu">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<!--
+  PÁGINA DE PROYECTO · kawchu
+  El nombre, la descripción, los links y el video salen de js/data.js
+  (busca slug: "kawchu"). Aquí editas el relato: Efecto, Método, Ensayo,
+  Función y Notas. Las imágenes van en assets/img/kawchu/ con los nombres
+  que aparecen abajo; mientras no existan, verás un marcador con la ruta.
+-->
+<body data-root="../" data-page="kawchu" class="">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <aside id="sidebar" class="sidebar"></aside>
+
+  <main id="contenido" class="main">
+
+    <!-- INICIO DINÁMICO · componente Cine (js/componentes/cine.js).
+         En escritorio, tres escenas que avanzan con el scroll; en teléfono o con
+         "reducir movimiento" se oculta y se ve la portada estática de abajo. -->
+    <section class="cine" data-cine aria-label="Introducción a Kawchu">
+      <div class="cine-escena">
+        <div class="cine-capa" data-capa="1"><img src="../assets/img/kawchu/portada.jpg" alt=""></div>
+        <div class="cine-capa" data-capa="2"><div class="cine-int"><img src="../assets/img/kawchu/final-1.jpg" alt="" loading="lazy"></div></div>
+        <div class="cine-capa" data-capa="3"><div class="cine-int"><img src="../assets/img/kawchu/final-3.jpg" alt="" loading="lazy"></div></div>
+        <div class="cine-sombra" aria-hidden="true"></div>
+
+        <div class="cine-hero" data-texto="1">
+          <h1 class="cine-titulo">Kawchu</h1>
+        </div>
+        <p class="cine-nota" data-texto="1">Tubo de acero curvado y caucho. Nada más.</p>
+        <div class="cine-insignia" data-texto="1" style="left:70%;top:22%">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="59" pathLength="1"/></svg>
+          <span class="v">0,9</span><span class="u">mm de caucho</span>
+        </div>
+
+        <div class="cine-hero cine-hero--2" data-texto="2">
+          <p class="cine-ceja">La membrana</p>
+          <h2 class="cine-titulo cine-titulo--2">Una cámara de bicicleta.<br>Estirada sobre acero.</h2>
+        </div>
+        <p class="cine-nota" data-texto="2">Sin pegamento ni tornillos: la propia tensión de la goma la mantiene en su lugar.</p>
+        <div class="cine-insignia" data-texto="2" style="left:76%;top:62%">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="59" pathLength="1"/></svg>
+          <span class="v">26/29</span><span class="u">aro</span>
+        </div>
+        <div class="cine-plato" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <figure class="p-portada"><img data-f="portada" alt=""></figure>
+
+    <header class="seccion p-cab grid">
+      <h1 data-f="titulo">Kawchu</h1>
+      <p class="subtitulo" data-f="subtitulo"></p>
+    </header>
+
+
+
+    <section class="acto grid" id="exploracion" data-indice="Exploración material">
+      <header class="acto-cab revela">
+        <h2>Exploración material</h2>
+      </header>
+      <div class="acto-cuerpo">
+        <h3 class="acto-h3 revela" id="probetas">Probetas</h3>
+        <ol class="probetas">
+          <li class="revela"><figure><img src="../assets/img/kawchu/probeta-1.png" alt="Probeta 1" loading="lazy"></figure><p>Se crea una superficie plana. El roce entre las intersecciones bloquea levemente el movimiento.</p></li>
+          <li class="revela"><figure><img src="../assets/img/kawchu/probeta-2.png" alt="Probeta 2" loading="lazy"></figure><p>El calado reduce la tensión longitudinal y permite que la goma se expanda.</p></li>
+          <li class="revela"><figure><img src="../assets/img/kawchu/probeta-3.png" alt="Probeta 3" loading="lazy"></figure><p>Se amolda a la superficie y, al contraerse, genera pliegues de forma natural en las zonas de menor tensión.</p></li>
+          <li class="revela"><figure><img src="../assets/img/kawchu/probeta-4.png" alt="Probeta 4" loading="lazy"></figure><p>Se fuerza la acumulación de material de forma deliberada: retiene el drapeado en una posición fija.</p></li>
+          <li class="revela"><figure><img src="../assets/img/kawchu/probeta-5.png" alt="Probeta 5" loading="lazy"></figure><p>Al introducir la cámara en una vara de acero de diámetro mayor, el drapeado queda fijo con gran firmeza y se convierte en una membrana rígida, apta para dar soporte estructural continuo.</p></li>
+        </ol>
+        <!-- data-te-fijar: el bloque queda fijo hasta que aparecen todas las observaciones -->
+        <div class="obs-fijo" data-te-fijar>
+          <div class="obs-texto">
+            <h3 class="acto-h3 revela" id="observaciones" data-indice="Observaciones">Observaciones</h3>
+            <!-- Text Effect (js/componentes/text-effect.js): cada observación aparece palabra por palabra al hacer scroll -->
+            <ul class="lista-obs" data-text-effect>
+              <li>Destaca por su capacidad de estirarse considerablemente sin riesgo de ruptura.</li>
+              <li>Al estirarse longitudinalmente, el material sufre una contracción transversal (efecto Poisson).</li>
+              <li>Su coeficiente de fricción garantiza una adherencia firme, incluso sobre metales.</li>
+              <li>Crea un drapeado al estar tenso en un solo eje.</li>
+            </ul>
+          </div>
+          <!-- Íconos: data-te-con="N" aparece junto con la observación N -->
+          <div class="obs-iconos" aria-hidden="true">
+            <img src="../assets/img/kawchu/icono-estiramiento.png" alt="" data-te-con="1" class="obs-icono obs-icono--estiramiento">
+            <img src="../assets/img/kawchu/icono-tension.png" alt="" data-te-con="3" class="obs-icono obs-icono--tension">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="acto grid" id="referencias" data-indice="Antecedentes y referentes">
+      <div class="acto-ancho acto-ancho--solo">
+        <!-- Abanicos: componente Card Hand Gallery (js/componentes/card-hand.js).
+             Cada <li> es una carta: foto, título, crédito y croquis (separados por coma). -->
+        <h2 class="acto-titulo">Antecedentes</h2>
+        <div class="mano" data-mano data-base="../assets/img/kawchu/canva/" data-ancho="210">
+          <ul class="mano-datos">
+            <li data-titulo="Texturado y repetición" data-credito="Wout Wessemius" data-croquis="croquis-a1.png"><img src="../assets/img/kawchu/canva/foto-a1.jpg" alt="Texturado y repetición, Wout Wessemius"></li>
+            <li data-titulo="Soporte mediante tensiones" data-credito="CTRLZAK" data-croquis="croquis-a2.png"><img src="../assets/img/kawchu/canva/foto-a2.jpg" alt="Soporte mediante tensiones, CTRLZAK"></li>
+            <li data-titulo="Tensión por plegado" data-credito="Shers Studio" data-croquis="croquis-a3.png"><img src="../assets/img/kawchu/canva/foto-a3.jpg" alt="Tensión por plegado, Shers Studio"></li>
+            <li data-titulo="Revestimiento y soporte" data-credito="" data-croquis="croquis-a4.png"><img src="../assets/img/kawchu/canva/foto-a4.jpg" alt="Revestimiento y soporte"></li>
+            <li data-titulo="Revestimiento y soporte" data-credito="" data-croquis="croquis-a4.png"><img src="../assets/img/kawchu/canva/foto-a4b.jpg" alt="Revestimiento y soporte"></li>
+            <li data-titulo="Envolventes" data-credito="" data-croquis="croquis-a5.png"><img src="../assets/img/kawchu/canva/foto-a5.jpg" alt="Envolventes"></li>
+            <li data-titulo="Envolventes" data-credito="" data-croquis="croquis-a6.png"><img src="../assets/img/kawchu/canva/foto-a6.jpg" alt="Envolventes"></li>
+            <li data-titulo="Tejido y densidad" data-credito="" data-croquis="croquis-a7.png"><img src="../assets/img/kawchu/canva/foto-a7.jpg" alt="Tejido y densidad"></li>
+            <li data-titulo="Variación de densidades" data-credito="Reposera Mistral · Roda Design" data-croquis="croquis-a7b.png"><img src="../assets/img/kawchu/canva/foto-a7b.jpg" alt="Variación de densidades, Reposera Mistral · Roda Design"></li>
+          </ul>
+        </div>
+        <h2 class="acto-titulo">Referentes</h2>
+        <div class="mano" data-mano data-base="../assets/img/kawchu/canva/" data-ancho="210">
+          <ul class="mano-datos">
+            <li data-titulo="Geometría modular" data-credito="Halita, sal mineral" data-croquis="croquis-r1.png"><img src="../assets/img/kawchu/canva/foto-r1.jpg" alt="Geometría modular, Halita, sal mineral"></li>
+            <li data-titulo="Tensado interno" data-credito="Star System · Mario Tsai · 2026" data-croquis="croquis-r2.png"><img src="../assets/img/kawchu/canva/foto-r2.jpg" alt="Tensado interno, Star System · Mario Tsai · 2026"></li>
+            <li data-titulo="Texturado" data-credito="Myrtillocactus geometrizans" data-croquis="croquis-r3.png"><img src="../assets/img/kawchu/canva/foto-r3.jpg" alt="Texturado, Myrtillocactus geometrizans"></li>
+            <li data-titulo="Banda continua" data-credito="O’ptasia · John Bizas · 2019" data-croquis="croquis-r4.png"><img src="../assets/img/kawchu/canva/foto-r4.jpg" alt="Banda continua, O’ptasia · John Bizas · 2019"></li>
+            <li data-titulo="Torsión" data-credito="Silla Moon · Serena Papait · 2023" data-croquis="croquis-r5.png,croquis-r5b.png"><img src="../assets/img/kawchu/canva/foto-r5.jpg" alt="Torsión, Silla Moon · Serena Papait · 2023"></li>
+            <li data-titulo="Sepia" data-credito="Sepia" data-croquis="croquis-r8.png"><img src="../assets/img/kawchu/canva/foto-r8.jpg" alt="Sepia, Sepia"></li>
+            <li data-titulo="Sobreposición y articulación" data-credito="Chanchito de tierra · Explora · 2018" data-croquis="croquis-r6.png"><img src="../assets/img/kawchu/canva/foto-r6.jpg" alt="Sobreposición y articulación, Chanchito de tierra · Explora · 2018"></li>
+            <li data-titulo="Repeticiones, una al lado de otra" data-credito="Seats · Mira Bergh Edenborg y Josephin Zachrisson · 2019" data-croquis="croquis-r7.png"><img src="../assets/img/kawchu/canva/foto-r7.jpg" alt="Repeticiones, una al lado de otra, Seats · Mira Bergh Edenborg y Josephin Zachrisson · 2019"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="acto grid" id="propuestas" data-indice="Evolución de propuesta">
+      <div class="acto-ancho acto-ancho--solo">
+        <!-- Túnel de croquis: componente propio (js/componentes/tunel.js).
+             El scroll avanza por el túnel pasando cada croquis; el último <li>
+             (data-final) es la vista a la que se llega. Para cambiar los croquis, edita los <li>. -->
+        <div class="tunel" data-tunel data-estilo="lineas">
+          <h2 class="tunel-titulo">Evolución de propuesta</h2>
+          <ul class="tunel-datos">
+          <li><img src="../assets/img/kawchu/propuestas/p01.png" alt="Croquis de propuesta 1" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p02.png" alt="Croquis de propuesta 2" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p03.png" alt="Croquis de propuesta 3" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p04.png" alt="Croquis de propuesta 4" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p05.png" alt="Croquis de propuesta 5" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p06.png" alt="Croquis de propuesta 6" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p07.png" alt="Croquis de propuesta 7" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p08.png" alt="Croquis de propuesta 8" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p09.png" alt="Croquis de propuesta 9" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p10.png" alt="Croquis de propuesta 10" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p11.png" alt="Croquis de propuesta 11" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p12.png" alt="Croquis de propuesta 12" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p13.png" alt="Croquis de propuesta 13" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p14.png" alt="Croquis de propuesta 14" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p15.png" alt="Croquis de propuesta 15" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p15b.png" alt="Croquis de propuesta: bandas de caucho sobre arcos de acero" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p16.png" alt="Croquis de propuesta 16" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p17.png" alt="Croquis de propuesta 17" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p18.png" alt="Croquis de propuesta 18" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p19.png" alt="Croquis de propuesta 19" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p20.png" alt="Croquis de propuesta 20" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p21.png" alt="Croquis de propuesta 21" draggable="false"></li>
+          <li><img src="../assets/img/kawchu/propuestas/p22.png" alt="Croquis de propuesta 22" draggable="false"></li>
+          <li data-final><img src="../assets/img/kawchu/isometrica.png" alt="Vista isométrica de Kawchu" draggable="false"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- CONSTRUCCIÓN: carrusel que se recorre con el scroll (js/componentes/pasos.js).
+         Cada <li> es un paso: foto, título y texto. -->
+    <section class="acto grid" id="construccion" data-indice="Construcción">
+      <div class="acto-ancho acto-ancho--solo">
+        <div class="pasos" data-pasos data-rotulo="Construcción">
+          <h2 class="pasos-cab">Construcción</h2>
+          <ol class="pasos-datos">
+            <li>
+              <img src="../assets/img/kawchu/construccion-1.jpg" alt="Doblado de los tubos de acero de la estructura en el taller" loading="lazy">
+              <h3>Doblado</h3>
+              <p>Los tubos de acero se curvan en el taller para formar los marcos de la estructura.</p>
+            </li>
+            <li>
+              <img src="../assets/img/kawchu/construccion-2.jpg" alt="Estructura de acero soldada sobre el mesón de trabajo" loading="lazy">
+              <h3>Estructura</h3>
+              <p>Los marcos se unen con un travesaño soldado; escuadras magnéticas mantienen los ángulos mientras se suelda.</p>
+            </li>
+            <li>
+              <img src="../assets/img/kawchu/construccion-3.jpg" alt="Detalle de la soldadura pulida en el tubo" loading="lazy">
+              <h3>Terminación</h3>
+              <p>Las uniones se pulen hasta dejar el tubo continuo, listo para pintar.</p>
+            </li>
+            <li>
+              <img src="../assets/img/kawchu/construccion-4.jpg" alt="Montaje de la cámara de caucho sobre la estructura pintada" loading="lazy">
+              <h3>Montaje</h3>
+              <p>Con la estructura pintada, la cámara de caucho se estira y se calza sobre los tubos.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section class="acto grid" id="funcion" data-indice="Resultado">
+      <header class="acto-cab revela">
+        <h2>Resultado</h2>
+      </header>
+      <div class="acto-cuerpo revela">
+        <figure class="fig  revela"><img src="../assets/img/kawchu/final-2.jpg" alt="Kawchu" loading="lazy" style="aspect-ratio:16/10"></figure><div class="galeria"><figure class="fig  revela"><img src="../assets/img/kawchu/final-1.jpg" alt="Detalle del drapeado sobre la estructura" loading="lazy"></figure><figure class="fig  revela"><img src="../assets/img/kawchu/final-3.jpg" alt="Kawchu a contraluz" loading="lazy"></figure></div><figure class="fig  revela"><img src="../assets/img/kawchu/textura-2.jpg" alt="Pliegues de la membrana" loading="lazy" style="aspect-ratio:16/10"></figure>
+      </div>
+    </section>
+    <!-- EQUIPO DE DISEÑO -->
+    <section class="seccion ficha grid" id="ficha">
+      <dl class="revela" style="grid-column:1/8">
+        <dt>Equipo de diseño</dt><dd data-f="equipo"></dd>
+      </dl>
+    </section>
+
+    <!-- MÁS DETALLES: librillo completo para descargar (assets/doc/kawchu-librillo.pdf) -->
+    <section class="acto grid" id="detalles">
+      <header class="acto-cab revela">
+        <h2>Más detalles del proyecto</h2>
+        <p class="pregunta">El librillo completo del proceso: material, observaciones, probetas, propuestas y planimetría.</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <div class="visor-acciones">
+          <a class="btn btn--acc" href="../assets/doc/kawchu-librillo.pdf" download="Kawchu-librillo.pdf">Descargar librillo · PDF 3 MB ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <nav class="p-siguiente" data-f="siguiente" aria-label="Siguiente proyecto"></nav>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/componentes/text-scramble.js"></script>
+  <script src="../js/componentes/text-effect.js"></script>
+  <script src="../js/componentes/spotlight.js"></script>
+  <script src="../js/componentes/cine.js"></script>
+  <script src="../js/componentes/card-hand.js"></script>
+  <script src="../js/componentes/tunel.js"></script>
+  <script src="../js/componentes/pasos.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

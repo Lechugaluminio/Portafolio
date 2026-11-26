@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lanzamiento No-Spin — Daniel</title>
+  <meta name="description" content="Lanzamiento No-Spin">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<!--
+  PÁGINA DE PROYECTO · lanzamiento-cuchillos
+  El nombre, la descripción, los links y el video salen de js/data.js
+  (busca slug: "lanzamiento-cuchillos"). Aquí editas el relato: Efecto, Método, Ensayo,
+  Función y Notas. Las imágenes van en assets/img/lanzamiento-cuchillos/ con los nombres
+  que aparecen abajo; mientras no existan, verás un marcador con la ruta.
+-->
+<body data-root="../" data-page="lanzamiento-cuchillos" class="tema-digital">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <aside id="sidebar" class="sidebar"></aside>
+
+  <main id="contenido" class="main">
+
+    <header class="seccion p-cab p-cab--media grid">
+      <div class="p-cab-texto">
+        <h1 data-f="titulo">Lanzamiento No-Spin</h1>
+        <p class="subtitulo" data-f="subtitulo"></p>
+        <p class="entradilla" data-f="resumen"></p>
+      </div>
+      <!-- video arriba, visible apenas carga la página; los botones van debajo -->
+      <div class="p-cab-media">
+          <figure class="video">
+            <!-- Video en assets/video/lanzamiento-cuchillos.mp4 -->
+            <video data-f="video" controls playsinline muted loop preload="metadata"></video>
+            <figcaption class="rotulo" style="margin-top:10px">Video · captura de la app con cámara simulada</figcaption>
+          </figure>
+        <div class="enlaces" data-f="enlaces"></div>
+      </div>
+    </header>
+
+
+    <!-- FICHA: los cinco elementos que pide la pauta -->
+    <section class="seccion ficha grid" id="ficha" data-indice="Ficha">
+      <dl class="revela">
+        <dt>Herramientas</dt><dd data-f="herramientas"></dd>
+      </dl>
+    </section>
+
+    <section class="acto grid" id="efecto" data-indice="El efecto">
+      <header class="acto-cab revela">
+        <h2>El efecto</h2>
+        <p class="pregunta">Qué ve y siente quien lo usa</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p class="grande">Un simulador de lanzamiento de cuchillos sin giro: se lanza con el brazo, frente a la cámara, y el cuchillo se clava en una diana de madera.</p><p>Dos jugadores se turnan, uno con cuchillos rojos y otro con azules, y cada impacto suma puntos según el anillo. Todo se controla con el cuerpo: dos dedos de la otra mano cambian el turno y un barrido limpia la diana.</p><figure class="fig fig--ancha revela"><img src="../assets/img/lanzamiento-cuchillos/portada.jpg" alt="Diana con cuchillos rojos y azules clavados" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 01</span><span>Diana después de varios lanzamientos de los dos jugadores · captura de la app con cámara simulada</span></figcaption></figure>
+      </div>
+    </section>
+    <section class="acto grid" id="metodo" data-indice="El método">
+      <header class="acto-cab revela">
+        <h2>El método</h2>
+        <p class="pregunta">Cómo funciona por dentro</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p>MediaPipe Holistic sigue las articulaciones del brazo. El lanzamiento se dispara por <strong>bloqueo de codo</strong>: cuando el codo pasa de flexionado a extendido (entre 155° y 175°) y frena de golpe, el sistema entiende que el brazo soltó el cuchillo.</p><p>La dirección del antebrazo y del índice define la puntería; la distancia entre los ojos estima qué tan lejos está la persona y abre o cierra la dispersión del impacto. La postura también cuenta: una muñeca quebrada penaliza la precisión. Los sonidos de impacto y caída se generan con Web Audio.</p><figure class="fig  revela"><img src="../assets/img/lanzamiento-cuchillos/impacto.jpg" alt="Impacto en el anillo de 6 puntos y vista biomecánica" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 02</span><span>Impacto y vista biomecánica del brazo (abajo a la izquierda) · captura de la app con cámara simulada</span></figcaption></figure>
+      </div>
+    </section>
+    <section class="acto grid" id="ensayo" data-indice="El ensayo">
+      <header class="acto-cab revela">
+        <h2>El ensayo</h2>
+        <p class="pregunta">Proceso, pruebas y errores</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p>El simulador comparte portal con <a href="pintura-con-luz.html">Pintura con luz</a>: una sola página con un selector arriba que cambia de aplicación y libera la cámara al hacerlo.</p><p>Para que funcionara sin teclado se agregaron una calibración del punto cero, un multiplicador de sensibilidad y gestos para el turno y la limpieza.</p><div class="galeria"><figure class="fig  revela"><img src="../assets/img/lanzamiento-cuchillos/inicio.jpg" alt="Pantalla de inicio del simulador" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 03</span><span>Pantalla de inicio</span></figcaption></figure><figure class="fig  revela"><img src="../assets/img/lanzamiento-cuchillos/dos-jugadores.jpg" alt="Cuchillos de los dos jugadores en la diana" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 04</span><span>Turno del jugador azul · captura de la app con cámara simulada</span></figcaption></figure></div>
+      </div>
+    </section>
+    <section class="acto grid" id="notas" data-indice="Notas">
+      <header class="acto-cab revela">
+        <h2>Notas</h2>
+        <p class="pregunta">Lo que aprendí y lo que cambiaría</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p><span class="todo">Pendiente: qué aprendiste, qué fue difícil y qué cambiarías.</span></p>
+      </div>
+    </section>
+    <nav class="p-siguiente" data-f="siguiente" aria-label="Siguiente proyecto"></nav>
+    </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/componentes/text-scramble.js"></script>
+  <script src="../js/componentes/spotlight.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

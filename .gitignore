@@ -1,0 +1,14 @@
+# Carpetas de trabajo local (no se publican)
+_to_delete/
+_editar/
+_pendientes/
+
+# Herramientas solo para probar en local
+servidor.js
+ver-sitio.bat
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+*.af~lock~

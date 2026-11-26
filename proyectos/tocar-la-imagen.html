@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MARTE — Daniel</title>
+  <meta name="description" content="MARTE">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<!--
+  PÁGINA DE PROYECTO · tocar-la-imagen
+  El nombre, la descripción, los links y el video salen de js/data.js
+  (busca slug: "tocar-la-imagen"). Aquí editas el relato: Efecto, Método, Ensayo,
+  Función y Notas. Las imágenes van en assets/img/tocar-la-imagen/ con los nombres
+  que aparecen abajo; mientras no existan, verás un marcador con la ruta.
+-->
+<body data-root="../" data-page="tocar-la-imagen" class="tema-digital">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <aside id="sidebar" class="sidebar"></aside>
+
+  <main id="contenido" class="main">
+
+    <header class="seccion p-cab p-cab--media grid">
+      <div class="p-cab-texto">
+        <h1 data-f="titulo">MARTE</h1>
+        <p class="subtitulo" data-f="subtitulo"></p>
+        <p class="entradilla" data-f="resumen"></p>
+      </div>
+      <!-- video arriba, visible apenas carga la página; los botones van debajo -->
+      <div class="p-cab-media">
+          <figure class="video">
+            <!-- Video en assets/video/tocar-la-imagen.mp4 -->
+            <video data-f="video" controls playsinline muted loop preload="metadata"></video>
+            <figcaption class="rotulo" style="margin-top:10px">Video · prueba con operadores simulados</figcaption>
+          </figure>
+        <div class="enlaces" data-f="enlaces"></div>
+      </div>
+    </header>
+
+
+    <!-- FICHA: los cinco elementos que pide la pauta -->
+    <section class="seccion ficha grid" id="ficha" data-indice="Ficha">
+      <dl class="revela">
+        <dt>Herramientas</dt><dd data-f="herramientas"></dd>
+      </dl>
+    </section>
+
+    <section class="acto grid" id="efecto" data-indice="El efecto">
+      <header class="acto-cab revela">
+        <h2>El efecto</h2>
+        <p class="pregunta">Qué ve y siente quien lo usa</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p class="grande">Dos teléfonos se convierten en los controles del brazo de muestreo de una sonda en el cráter Jezero de Marte. Uno mueve el brazo, el otro maneja la garra, y la máquina solo obedece cuando los dos se ponen de acuerdo.</p><p>Si las miras de los dos jugadores no coinciden, los servos se pelean: la imagen se rompe en bandas y suena la fricción de las ruedas. Cuando se superponen, se produce el <strong>acople</strong>, la imagen se limpia y la garra responde. Las rocas grandes solo se pueden mover entre los dos.</p><figure class="fig fig--ancha revela"><img src="../assets/img/tocar-la-imagen/portada.jpg" alt="Brazo de la sonda sobre el suelo marciano" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 01</span><span>El brazo y la garra sobre el suelo del cráter · captura con operador simulado</span></figcaption></figure>
+      </div>
+    </section>
+    <section class="acto grid" id="metodo" data-indice="El método">
+      <header class="acto-cab revela">
+        <h2>El método</h2>
+        <p class="pregunta">Cómo funciona por dentro</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p>Cada teléfono escanea un QR y entra a una página de control. Inclinar el teléfono mueve el brazo o la mira de la garra; dos dedos abren y cierran la pinza, y un tercer dedo la bloquea. Todo viaja por <strong>MQTT</strong> a un broker público (EMQX) y la pantalla combina los mensajes y mide cuánto difieren los dos operadores.</p><div class="galeria"><figure class="fig  revela"><img src="../assets/img/tocar-la-imagen/acople.jpg" alt="Las dos miras superpuestas: acople" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 02</span><span>Acople: la garra responde</span></figcaption></figure><figure class="fig  revela"><img src="../assets/img/tocar-la-imagen/sin-senal.jpg" alt="Imagen con interferencia total" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 03</span><span>Desacuerdo total: "sin señal"</span></figcaption></figure></div>
+      </div>
+    </section>
+    <section class="acto grid" id="ensayo" data-indice="El ensayo">
+      <header class="acto-cab revela">
+        <h2>El ensayo</h2>
+        <p class="pregunta">Proceso, pruebas y errores</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p>El proyecto partió de <em>Tacto</em>, la base del curso. Las pruebas se hicieron primero con un broker local y un Motorola g15, y después se pasó a EMQX para la versión publicada. El proyecto primero se llamó ACOPLE.</p><div class="galeria"><figure class="fig  revela"><img src="../assets/img/tocar-la-imagen/un-operador.jpg" alt="Un solo operador controlando todo el brazo" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 04</span><span>Con un jugador, un teléfono controla todo</span></figcaption></figure><figure class="fig  revela"><img src="../assets/img/tocar-la-imagen/avanzar.jpg" alt="La sonda avanza a otro punto del cráter" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 05</span><span>AVANZAR: la sonda rueda a otro sector</span></figcaption></figure></div>
+      </div>
+    </section>
+    <section class="acto grid" id="notas" data-indice="Notas">
+      <header class="acto-cab revela">
+        <h2>Notas</h2>
+        <p class="pregunta">Lo que aprendí y lo que cambiaría</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p>Aprendí que lo que es intuitivo para una persona puede no serlo para otra. La experiencia se vuelve variable si depende netamente de la coordinación del usuario, que puede no tener manos estables. Además, si uno de los teléfonos tiene una conexión lenta, la operación del brazo se siente frustrante sin que sea culpa del jugador. Son lecciones para implementar en los próximos proyectos.</p><p>Por otro lado, me pareció fascinante el nivel de conexión que se puede lograr con los sensores del teléfono: abre muchas posibilidades. Permite tocar algo que no existe o que está en otro lugar, y de ahí salió la idea de manipular una sonda muy, muy lejos.</p>
+      </div>
+    </section>
+    <nav class="p-siguiente" data-f="siguiente" aria-label="Siguiente proyecto"></nav>
+    </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/componentes/text-scramble.js"></script>
+  <script src="../js/componentes/spotlight.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

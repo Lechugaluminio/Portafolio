@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel — Diseñador industrial</title>
+  <meta name="description" content="Portafolio de Daniel, diseñador industrial. Muebles y experiencias digitales que esconden un mecanismo.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-root="" data-page="inicio">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <aside id="sidebar" class="sidebar"></aside>
+
+  <main id="contenido" class="main">
+
+    <!-- ============ PORTADA ============ -->
+    <section class="hero grid">
+      <div class="hero-texto">
+        <span class="rotulo">Portafolio · 2026 · Escuela de Diseño UDP</span>
+        <h1 class="hero-nombre">Daniel<br><em>Victoriano</em></h1>
+        <p class="hero-frase">
+          Diseñador industrial. Hago muebles y experiencias digitales que esconden un
+          <span class="scramble" data-words="mecanismo,pájaro,engranaje,secreto">mecanismo</span>.
+        </p>
+        <div class="hero-acciones">
+          <a class="tecla" href="#proyectos" data-tecla><span class="tecla-base" aria-hidden="true"></span><span class="tecla-cara"><span class="tecla-luz" aria-hidden="true"></span>Ver proyectos ↓</span></a>
+          <a class="tecla tecla--sec" href="#sobre-mi" data-tecla><span class="tecla-base" aria-hidden="true"></span><span class="tecla-cara"><span class="tecla-luz" aria-hidden="true"></span>Sobre mí</span></a>
+          <a class="tecla tecla--sec" href="#contacto" data-tecla><span class="tecla-base" aria-hidden="true"></span><span class="tecla-cara"><span class="tecla-luz" aria-hidden="true"></span>Contacto</span></a>
+        </div>
+      </div>
+
+      <!-- fig. 01: ilustración original. Clic = dar cuerda -->
+      <figure class="hero-figura" tabindex="0" role="button" aria-label="Ave autómata: presiona para darle cuerda">
+        <svg viewBox="0 0 420 500" aria-hidden="true">
+          <defs><clipPath id="ventana"><rect x="140" y="350" width="180" height="80"/></clipPath></defs>
+
+          <g class="aut-linea aut-acc" opacity=".35" data-gear="28" data-r="150" data-gira="28" data-dir="-1" data-pos="250 190"></g>
+
+          <!-- ave -->
+          <polygon class="aut-linea aut-relleno" points="292,196 372,166 360,192 378,212 300,214"/>
+          <polygon class="aut-linea aut-relleno" points="150,190 205,160 268,166 304,204 262,236 186,232"/>
+          <g class="cabeza">
+            <circle class="aut-linea aut-relleno" cx="150" cy="165" r="26"/>
+            <polygon class="aut-linea aut-relleno" points="126,158 94,169 126,175"/>
+            <circle cx="143" cy="160" r="3" fill="currentColor"/>
+          </g>
+          <g class="ala">
+            <polygon class="aut-linea aut-relleno" points="200,182 258,140 318,146 280,186 216,200"/>
+            <polyline class="aut-linea" points="232,172 292,152"/>
+            <polyline class="aut-linea" points="244,184 296,166"/>
+          </g>
+          <polyline class="aut-linea" points="212,232 206,262"/>
+          <polyline class="aut-linea" points="240,234 246,262"/>
+
+          <!-- percha y vástago -->
+          <line class="aut-linea" x1="168" y1="264" x2="292" y2="264"/>
+          <line class="aut-linea" x1="230" y1="264" x2="230" y2="330"/>
+
+          <!-- caja -->
+          <rect class="aut-linea aut-relleno" x="120" y="330" width="220" height="120"/>
+          <rect class="aut-linea" x="140" y="350" width="180" height="80"/>
+          <g clip-path="url(#ventana)">
+            <g class="aut-linea" data-gear="14" data-r="34" data-gira="14" data-dir="1" data-pos="200 392"></g>
+            <g class="aut-linea aut-acc" data-gear="10" data-r="25" data-gira="10" data-dir="-1" data-fase="18" data-pos="258 400"></g>
+          </g>
+
+          <!-- llave de cuerda -->
+          <line class="aut-linea" x1="340" y1="390" x2="364" y2="390"/>
+          <g class="aut-linea aut-acc" data-gira="6" data-dir="1" data-pos="374 390">
+            <ellipse cx="0" cy="-9" rx="7" ry="9"/><ellipse cx="0" cy="9" rx="7" ry="9"/>
+          </g>
+
+          <!-- rótulos de lámina -->
+          <text class="aut-texto" x="14" y="104">fig. 01 — ave autómata</text>
+          <polyline class="aut-cota" points="96,168 60,112 14,112"/>
+          <text class="aut-texto" x="322" y="96">ala · bisagra</text>
+          <polyline class="aut-cota" points="300,148 340,104 404,104"/>
+          <text class="aut-texto" x="346" y="436">dar cuerda</text>
+          <polyline class="aut-cota" points="374,402 374,424"/>
+          <polyline class="aut-cota" points="120,472 340,472"/>
+          <polyline class="aut-linea" points="120,466 120,478"/><polyline class="aut-linea" points="340,466 340,478"/>
+          <text class="aut-texto" x="219" y="490" text-anchor="middle">220</text>
+        </svg>
+        <figcaption class="rotulo">Clic para dar cuerda</figcaption>
+      </figure>
+
+      <div class="hero-pie rotulo"><span>Santiago, Chile</span><span>Bajar ↓</span></div>
+    </section>
+
+    <!-- ============ INTERESES ============ -->
+    <div class="cinta" aria-label="Intereses">
+      <div class="cinta-pista">
+        <span>Magia</span><span>Aves</span><span>Piezas mecánicas</span><span>Autómatas</span>
+        <span>Rótulas</span><span>Engranajes</span><span>Fundición</span><span>Humo y sonido</span>
+      </div>
+    </div>
+
+    <!-- ============ ÍNDICE DIVIDIDO ============ -->
+    <!-- PROYECTOS · tarjetas que se apilan al hacer scroll (se arman desde js/data.js) -->
+    <section id="proyectos" class="pila-seccion" aria-label="Proyectos">
+      <ol id="pila" class="pila"></ol>
+    </section>
+
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <!-- Continuación de la portada: al bajar después de los proyectos se llega a "Sobre mí".
+         (about.html ahora solo redirige aquí, a index.html#sobre-mi) -->
+    <!-- PARTE SUPERIOR · componente Scattered About (js/componentes/scattered-about.js)
+         Para cambiar una foto, cambia el src. Posición: --l izquierda, --t arriba,
+         --w ancho (en % del escenario), --r proporción. data-vel = parallax en px. -->
+    <header class="scatter" id="sobre-mi" data-scatter>
+      <div class="scatter-escena">
+        <div class="scatter-fotos">
+          <figure class="scatter-foto" style="--l:0;--t:10;--w:17;--r:4/5" data-vel="60">
+            <img src="assets/img/escuchar-la-imagen/pluma-vertical.jpg" alt="Turbulencia armónica: la pluma de humo leída por la plataforma">
+          </figure>
+          <figure class="scatter-foto" style="--l:21;--t:0;--w:10;--r:3/4" data-vel="120">
+            <img src="assets/img/stigma/detalle-luz.jpg" alt="Stigma: luz a través del PVC plegado">
+          </figure>
+          <figure class="scatter-foto" style="--l:8;--t:70;--w:12;--r:1" data-vel="30">
+            <img src="assets/img/kawchu/textura-2.jpg" alt="Kawchu: pliegues de la cámara de caucho">
+          </figure>
+          <figure class="scatter-foto" style="--l:70;--t:4;--w:8;--r:1" data-vel="110">
+            <img src="assets/img/stigma/final-1.jpg" alt="Stigma: detalle encendido">
+          </figure>
+          <figure class="scatter-foto" style="--l:79;--t:0;--w:21;--r:4/5" data-vel="50">
+            <img src="assets/img/kawchu/final-2.jpg" alt="Kawchu: taburete a contraluz">
+          </figure>
+          <figure class="scatter-foto" style="--l:72;--t:72;--w:13;--r:4/3" data-vel="90">
+            <img src="assets/img/stigma/portada.jpg" alt="Stigma encendida sobre el muro">
+          </figure>
+        </div>
+        <div class="scatter-texto revela">
+          <span class="rotulo">Sobre mí</span>
+          <h2 class="scatter-titulo">Me interesan los objetos que <em class="acc">guardan un secreto</em>.</h2>
+          <p>Soy Daniel Victoriano, estudiante de Diseño Industrial en la UDP. Lo que más me gusta de esta disciplina es la combinación de creatividad, tecnología y exploración para hacer realidad cosas de la imaginación.</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="bloque grid revela" id="origen" data-indice="De dónde vengo">
+      <span class="rotulo">01 · De dónde vengo</span>
+      <h2>Del banco de trabajo a la pantalla</h2>
+      <div class="cuerpo">
+        <p><span class="todo">Cuenta de dónde vienes: dónde creciste, cómo llegaste al diseño, qué objeto o momento te hizo elegir esta carrera.</span></p>
+        <p><span class="todo">Qué haces hoy: en qué año vas, qué estás explorando este semestre.</span></p>
+      </div>
+    </section>
+
+    <!-- MIS OTROS INTERESES · componente Ascenso (js/componentes/ascenso.js):
+         primero se lee el título; al bajar, las fotos suben y pasan por delante -->
+    <section class="ascenso" id="intereses" data-ascenso data-indice="Mis otros intereses">
+      <div class="ascenso-escena">
+        <div class="ascenso-titulo">
+          <span class="rotulo">02 · Mis otros intereses</span>
+          <h2>Dibujo y fotografía de aves</h2>
+        </div>
+        <figure class="ascenso-foto" style="--x:6;--w:26" data-inicio="0.02" data-vel="1.0"><img src="assets/img/intereses/dibujo-artequin.jpg" alt="Dibujo en acuarela del Museo Artequin" loading="lazy"></figure>
+        <figure class="ascenso-foto" style="--x:60;--w:32" data-inicio="0.105" data-vel="0.95"><img src="assets/img/intereses/mirlo-espejo.jpg" alt="Mirlo frente a su reflejo en un espejo de auto" loading="lazy"></figure>
+        <figure class="ascenso-foto" style="--x:8;--w:48" data-inicio="0.19" data-vel="1.0"><img src="assets/img/intereses/croquis-santiago.jpg" alt="Croquis panorámico: vista desde plaza Pedro de Valdivia" loading="lazy"></figure>
+        <figure class="ascenso-foto" style="--x:58;--w:30" data-inicio="0.275" data-vel="1.05"><img src="assets/img/intereses/picaflor.jpg" alt="Picaflor en una flor de aloe" loading="lazy"></figure>
+        <figure class="ascenso-foto" style="--x:72;--w:22" data-inicio="0.36" data-vel="0.9"><img src="assets/img/intereses/pequen.jpg" alt="Pequén sobre un cable" loading="lazy"></figure>
+        <figure class="ascenso-foto" style="--x:8;--w:24" data-inicio="0.445" data-vel="1.0"><img src="assets/img/intereses/croquis-escalera.jpg" alt="Croquis de una escalera" loading="lazy"></figure>
+        <figure class="ascenso-foto" style="--x:40;--w:30" data-inicio="0.53" data-vel="1.0"><img src="assets/img/intereses/golondrina.jpg" alt="Golondrina en vuelo frente a un muro de piedra" loading="lazy"></figure>
+        <figure class="ascenso-foto" style="--x:66;--w:28" data-inicio="0.615" data-vel="0.95"><img src="assets/img/intereses/tortola.jpg" alt="Tórtola sobre una baranda" loading="lazy"></figure>
+        <figure class="ascenso-foto" style="--x:24;--w:24" data-inicio="0.7" data-vel="1.1"><img src="assets/img/intereses/queltehue.jpg" alt="Queltehue con las alas abiertas" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section class="bloque grid revela" id="metodo" data-indice="Cómo trabajo">
+      <span class="rotulo">03 · Cómo trabajo</span>
+      <h2>Del croquis a la realidad</h2>
+      <div class="cuerpo">
+        <p>Me gusta llegar rápido al material. Fundo piezas de aluminio con plumavit perdido en arena,
+          curvo colihue con calor y modelo en Rhino para pasar a planos de taller. En lo digital hago lo mismo:
+          prototipos pequeños en el navegador que se prueban en el teléfono desde el primer día.</p>
+        <h3 class="cuerpo-sub rotulo">Herramientas que uso</h3>
+        <table class="tabla">
+          <tr><td>Modelado</td><td>Rhino 8</td></tr>
+          <tr><td>Taller</td><td>Fundición de aluminio, torneado, curvado con calor, soldadura</td></tr>
+          <tr><td>Código</td><td>HTML, CSS, JavaScript, MQTT, Web Audio, GitHub Pages</td></tr>
+          <tr><td>Imagen</td><td>Adobe Lightroom, Vizcom, Canva Affinity</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="seccion contacto-banda grid">
+      <h2 class="revela">Contacto</h2>
+      <div class="datos revela">
+        <div class="dato" data-contacto="correo"><span class="rotulo">Correo</span><span class="valor">pendiente</span><a class="tecla tecla--sec tecla--mini" data-tecla data-ir target="_blank" rel="noopener"><span class="tecla-base" aria-hidden="true"></span><span class="tecla-cara"><span class="tecla-luz" aria-hidden="true"></span>Ir ↗</span></a></div>
+        <div class="dato" data-contacto="github"><span class="rotulo">GitHub</span><span class="valor">pendiente</span><a class="tecla tecla--sec tecla--mini" data-tecla data-ir target="_blank" rel="noopener"><span class="tecla-base" aria-hidden="true"></span><span class="tecla-cara"><span class="tecla-luz" aria-hidden="true"></span>Ir ↗</span></a></div>
+        <div class="dato" data-contacto="linkedin"><span class="rotulo">LinkedIn</span><span class="valor">pendiente</span><a class="tecla tecla--sec tecla--mini" data-tecla data-ir target="_blank" rel="noopener"><span class="tecla-base" aria-hidden="true"></span><span class="tecla-cara"><span class="tecla-luz" aria-hidden="true"></span>Ir ↗</span></a></div>
+      </div>
+    </section>
+
+    <footer class="pie rotulo">
+      <span data-nombre>Daniel</span>
+      <span><a href="https://github.com/Lechugaluminio/lechugaluminio.github.io#créditos" target="_blank" rel="noopener">Créditos ↗</a></span>
+    </footer>
+  </main>
+
+  <noscript><p style="padding:2rem">Este sitio necesita JavaScript para mostrar el menú y los proyectos.</p></noscript>
+  <script src="js/data.js"></script>
+  <script src="js/componentes/text-scramble.js"></script>
+  <script src="js/componentes/spotlight.js"></script>
+  <script src="js/componentes/scattered-about.js"></script>
+  <script src="js/componentes/ascenso.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

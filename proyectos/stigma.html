@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stigma — Daniel</title>
+  <meta name="description" content="Stigma">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<!--
+  PÁGINA DE PROYECTO · stigma
+  Misma estructura que Kawchu. El nombre, la descripción y el equipo salen de
+  js/data.js (busca slug: "stigma"). Las imágenes están en assets/img/stigma/:
+  recortes de las láminas del librillo (canva/, propuestas/, caracteristica-*,
+  obs-*, paso-*, isometrica.png) y las fotos del objeto (portada, final-*, detalle-luz).
+-->
+<body data-root="../" data-page="stigma" class="">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <aside id="sidebar" class="sidebar"></aside>
+
+  <main id="contenido" class="main">
+
+    <!-- INICIO DINÁMICO · componente Cine (js/componentes/cine.js).
+         En escritorio, tres escenas que avanzan con el scroll; en teléfono o con
+         "reducir movimiento" se oculta y se ve la portada estática de abajo. -->
+    <section class="cine" data-cine aria-label="Introducción a Stigma">
+      <div class="cine-escena">
+        <div class="cine-capa" data-capa="1"><img src="../assets/img/stigma/portada.jpg" alt=""></div>
+        <div class="cine-capa" data-capa="2"><div class="cine-int"><img src="../assets/img/stigma/final-1.jpg" alt="" loading="lazy"></div></div>
+        <div class="cine-capa" data-capa="3"><div class="cine-int"><img src="../assets/img/stigma/detalle-luz.jpg" alt="" loading="lazy"></div></div>
+        <div class="cine-sombra" aria-hidden="true"></div>
+
+        <div class="cine-hero" data-texto="1">
+          <h1 class="cine-titulo">Stigma</h1>
+        </div>
+        <p class="cine-nota" data-texto="1">Tubo de canaleta, calor y presión.</p>
+        <div class="cine-insignia" data-texto="1" style="left:70%;top:22%">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="59" pathLength="1"/></svg>
+          <span class="v">Ø80</span><span class="u">mm de PVC</span>
+        </div>
+
+        <div class="cine-hero cine-hero--2" data-texto="2">
+          <p class="cine-ceja">El pliegue</p>
+          <h2 class="cine-titulo cine-titulo--2">Una canaleta de techo.<br>Plegada con calor.</h2>
+        </div>
+        <p class="cine-nota" data-texto="2">Entre 80 y 100 °C el PVC se vuelve maleable; al enfriarse, conserva la forma nueva.</p>
+        <div class="cine-insignia" data-texto="2" style="left:76%;top:62%">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="59" pathLength="1"/></svg>
+          <span class="v">80–100</span><span class="u">°C</span>
+        </div>
+        <div class="cine-plato" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <figure class="p-portada"><img data-f="portada" alt=""></figure>
+
+    <header class="seccion p-cab grid">
+      <h1 data-f="titulo">Stigma</h1>
+      <p class="subtitulo" data-f="subtitulo"></p>
+    </header>
+
+    <section class="acto grid" id="exploracion" data-indice="Exploración material">
+      <header class="acto-cab revela">
+        <h2>Exploración material</h2>
+      </header>
+      <div class="acto-cuerpo">
+        <h3 class="acto-h3 revela" id="caracteristicas">Características</h3>
+        <ol class="probetas probetas--3">
+          <li class="revela"><figure><img src="../assets/img/stigma/caracteristica-1.png" alt="Mano moldeando un tubo de PVC caliente" loading="lazy"></figure><p><b>Capacidad termoplástica.</b> Se deforma y moldea bajo calor.</p></li>
+          <li class="revela"><figure><img src="../assets/img/stigma/caracteristica-2.png" alt="Persona apoyando el pie sobre un tubo de PVC vertical" loading="lazy"></figure><p><b>Rigidez estructural.</b> Bajo carga axial soporta el peso corporal sin deformación permanente: su geometría cilíndrica distribuye la presión.</p></li>
+          <li class="revela"><figure><img src="../assets/img/stigma/caracteristica-3.png" alt="Tubo calentado y luego curvado con las manos" loading="lazy"></figure><p><b>Memoria de forma.</b> Al enfriarse, recupera su rigidez y conserva la forma nueva.</p></li>
+        </ol>
+        <!-- data-te-fijar: el bloque queda fijo hasta que aparecen todas las observaciones -->
+        <div class="obs-fijo" data-te-fijar>
+          <div class="obs-texto">
+            <h3 class="acto-h3 revela" id="observaciones" data-indice="Observaciones">Observaciones</h3>
+            <!-- Text Effect (js/componentes/text-effect.js): cada observación aparece palabra por palabra al hacer scroll -->
+            <ul class="lista-obs" data-text-effect>
+              <li>A los 80 °C se vuelve maleable.</li>
+              <li>Cerca de los 140 °C se fragiliza.</li>
+              <li>El exceso térmico lo vuelve quebradizo.</li>
+              <li>Al comprimirse, el material se desplaza hacia el exterior.</li>
+              <li>El agua o el aire aceleran el endurecimiento.</li>
+            </ul>
+          </div>
+          <!-- Íconos: data-te-con="N" aparece junto con la observación N;
+               data-te-solo deja a la vista solo el de la última observación -->
+          <div class="obs-iconos obs-iconos--solo" data-te-solo aria-hidden="true">
+            <img src="../assets/img/stigma/obs-1.png" alt="" data-te-con="1" class="obs-icono">
+            <img src="../assets/img/stigma/obs-2.png" alt="" data-te-con="2" class="obs-icono">
+            <img src="../assets/img/stigma/obs-3.png" alt="" data-te-con="3" class="obs-icono">
+            <img src="../assets/img/stigma/obs-4.png" alt="" data-te-con="4" class="obs-icono">
+            <img src="../assets/img/stigma/obs-5.png" alt="" data-te-con="5" class="obs-icono">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="acto grid" id="referencias" data-indice="Antecedentes y referentes">
+      <div class="acto-ancho acto-ancho--solo">
+        <!-- Abanicos: componente Card Hand Gallery (js/componentes/card-hand.js).
+             Cada <li> es una carta: foto, título, crédito y croquis (separados por coma). -->
+        <h2 class="acto-titulo">Antecedentes</h2>
+        <div class="mano" data-mano data-base="../assets/img/stigma/canva/" data-ancho="210">
+          <ul class="mano-datos">
+            <li data-titulo="Relieve y curvatura" data-credito="PVC Handblowing Project · Kodai Iwamoto · 2020" data-croquis="croquis-a1.png,croquis-a1b.png,croquis-a1c.png"><img src="../assets/img/stigma/canva/foto-a1.jpg" alt="Relieve y curvatura, PVC Handblowing Project · Kodai Iwamoto"></li>
+            <li data-titulo="Módulo y configuración" data-credito="" data-croquis="croquis-a2.png,croquis-a2b.png"><img src="../assets/img/stigma/canva/foto-a2.jpg" alt="Módulo y configuración"></li>
+            <li data-titulo="Quiebres de continuidad" data-credito="Vapor Collection · Pieke Bergmans · 2014" data-croquis="croquis-a3.png,croquis-a3b.png"><img src="../assets/img/stigma/canva/foto-a3.jpg" alt="Quiebres de continuidad, Vapor Collection · Pieke Bergmans"></li>
+            <li data-titulo="Variación de contorno" data-credito="Wavy Vase · Fernando Jerez · 2018" data-croquis="croquis-a4.png,croquis-a4b.png"><img src="../assets/img/stigma/canva/foto-a4.jpg" alt="Variación de contorno, Wavy Vase · Fernando Jerez"></li>
+            <li data-titulo="Relieve, luces y sombras" data-credito="110_30_OG · Ayal Pomerantz" data-croquis="croquis-a5.png,croquis-a5b.png"><img src="../assets/img/stigma/canva/foto-a5.jpg" alt="Relieve, luces y sombras, 110_30_OG · Ayal Pomerantz"></li>
+            <li data-titulo="Repetición y continuidad" data-credito="The Gardener’s Chair · Theo Leclercq y Camille Viallet · 2022" data-croquis="croquis-a6.png,croquis-a6b.png"><img src="../assets/img/stigma/canva/foto-a6.jpg" alt="Repetición y continuidad, The Gardener’s Chair"></li>
+            <li data-titulo="Rotación y apilamiento" data-credito="Tumbler · Brandon Petry · 2017" data-croquis="croquis-a7.png,croquis-a7b.png"><img src="../assets/img/stigma/canva/foto-a7.jpg" alt="Rotación y apilamiento, Tumbler · Brandon Petry"></li>
+            <li data-titulo="Eje central" data-credito="Tripetalous" data-croquis="croquis-a8.png,croquis-a8b.png"><img src="../assets/img/stigma/canva/foto-a8.jpg" alt="Eje central, Tripetalous"></li>
+          </ul>
+        </div>
+        <h2 class="acto-titulo">Referentes</h2>
+        <div class="mano" data-mano data-base="../assets/img/stigma/canva/" data-ancho="210">
+          <ul class="mano-datos">
+            <li data-titulo="Deformación por compresión" data-credito="Luisaviaroma" data-croquis="croquis-r1.png,croquis-r1b.png"><img src="../assets/img/stigma/canva/foto-r1.jpg" alt="Deformación por compresión, Luisaviaroma"></li>
+            <li data-titulo="Espiral" data-credito="Acroptychia metableta" data-croquis="croquis-r2.png,croquis-r2b.png,croquis-r2c.png"><img src="../assets/img/stigma/canva/foto-r2.jpg" alt="Espiral, Acroptychia metableta"></li>
+            <li data-titulo="Formación por sedimentación" data-credito="Blanchard Springs" data-croquis="croquis-r3.png,croquis-r3b.png"><img src="../assets/img/stigma/canva/foto-r3.jpg" alt="Formación por sedimentación, Blanchard Springs"></li>
+            <li data-titulo="Bifurcaciones" data-credito="Dracaena cinnabari" data-croquis="croquis-r4.png,croquis-r4b.png"><img src="../assets/img/stigma/canva/foto-r4.jpg" alt="Bifurcaciones, Dracaena cinnabari"></li>
+            <li data-titulo="Curvatura continua" data-credito="Silla Panton · Verner Panton · 1967" data-croquis="croquis-r5.png,croquis-r6.png"><img src="../assets/img/stigma/canva/foto-r5.jpg" alt="Curvatura continua, Silla Panton · Verner Panton"></li>
+            <li data-titulo="Raíces tabulares" data-credito="Samaúma" data-croquis="croquis-r6b.png"><img src="../assets/img/stigma/canva/foto-r6.jpg" alt="Raíces tabulares, Samaúma"></li>
+            <li data-titulo="Arco y ramificación" data-credito="Sagrada Familia · Antoni Gaudí · 1882" data-croquis="croquis-r7.png,croquis-r8.png"><img src="../assets/img/stigma/canva/foto-r7.jpg" alt="Arco y ramificación, Sagrada Familia · Antoni Gaudí"></li>
+            <li data-titulo="Pliegue radial" data-credito="Silla Orgone · Marc Newson · 1993" data-croquis="croquis-r8b.png"><img src="../assets/img/stigma/canva/foto-r8.jpg" alt="Pliegue radial, Silla Orgone · Marc Newson"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="acto grid" id="propuestas" data-indice="Evolución de propuesta">
+      <div class="acto-ancho acto-ancho--solo">
+        <!-- Túnel de croquis: componente propio (js/componentes/tunel.js).
+             El scroll avanza por el túnel pasando cada croquis; el último <li>
+             (data-final) es la vista a la que se llega. Para cambiar los croquis, edita los <li>. -->
+        <div class="tunel" data-tunel data-estilo="lineas">
+          <h2 class="tunel-titulo">Evolución de propuesta</h2>
+          <ul class="tunel-datos">
+          <li><img src="../assets/img/stigma/propuestas/t01.png" alt="Croquis temprano: tubos con pliegues y formas ramificadas" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/t02.png" alt="Croquis temprano: estructura de tres patas con cuerpo plegado" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/c01.jpg" alt="Croquis: lámpara de mesa con pantalla y base de pliegues" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/c02.jpg" alt="Croquis: pieza plegada que sale del muro" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/c03.jpg" alt="Croquis: lámpara de tramos curvos superpuestos" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/c04.jpg" alt="Croquis: tubos en racimo y pliegues en hilera" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/c05.jpg" alt="Croquis: drapeado textil: lámpara y perchero" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/c06.jpg" alt="Croquis: lámpara de piso: tubo en espiral sobre una base" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/c07.jpg" alt="Croquis: columna de cuerpos abombados" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/c08.jpg" alt="Croquis: columna con remate en cruz y base de pliegues" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/c09.jpg" alt="Croquis: columna de tramos facetados con perforaciones" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/c10.jpg" alt="Croquis: lámpara en U de PVC con dos focos" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/c11.jpg" alt="Croquis: uniones del tubo y anclaje al muro" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/s01.png" alt="Croquis de propuesta: espiral sobre un pie" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/s02.jpg" alt="Propuesta final: tramo recto con abrazadera" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/s03.jpg" alt="Propuesta final: la espiral sobre el muro" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/s04.jpg" alt="Propuesta final: zona de calor aplicada" draggable="false"></li>
+          <li><img src="../assets/img/stigma/propuestas/s05.jpg" alt="Modelo 3D: tramos plegados y curva en S" draggable="false"></li>
+          <li><img src="../assets/img/stigma/isometrica.png" alt="Vista isométrica de Stigma" draggable="false"></li>
+          <li data-final><img src="../assets/img/stigma/propuestas/s06.jpg" alt="Modelo 3D: la espiral completa" draggable="false"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- CONSTRUCCIÓN: carrusel que se recorre con el scroll (js/componentes/pasos.js).
+         Cada <li> es un paso: foto, título y texto. -->
+    <section class="acto grid" id="construccion" data-indice="Construcción">
+      <div class="acto-ancho acto-ancho--solo">
+        <div class="pasos" data-pasos data-rotulo="Construcción">
+          <h2 class="pasos-cab">Construcción</h2>
+          <ol class="pasos-datos">
+            <li>
+              <img src="../assets/img/stigma/fabricacion-1.jpg" alt="Prueba de translucidez: tubo de PVC iluminado desde adentro" loading="lazy">
+              <h3>Prueba de translucidez</h3>
+              <p>Se ilumina el tubo desde adentro para ver cómo deja pasar la luz y buscar una fuente de iluminación adecuada.</p>
+            </li>
+            <li>
+              <img src="../assets/img/stigma/fabricacion-2.jpg" alt="Tubo deformado por calor y compresión, con pliegues a lo largo" loading="lazy">
+              <h3>Deformación por calor y compresión</h3>
+              <p>Se calienta un tramo entre 80 y 100 °C y se presionan los extremos hasta que aparece el pliegue. Al enfriarse, el PVC fija la forma, y el proceso se repite a lo largo del tubo.</p>
+            </li>
+            <li>
+              <img src="../assets/img/stigma/fabricacion-3.jpg" alt="Prueba de anclaje al muro: varilla de acero y placa de madera atravesando el tubo" loading="lazy">
+              <img src="../assets/img/stigma/fabricacion-3b.jpg" alt="Prueba de anclaje al muro: abrazadera de cobre" loading="lazy">
+              <h3>Pruebas de anclaje</h3>
+              <p>Se prueban formas de fijar el tubo al muro: una varilla de acero que lo atraviesa y lo une a una placa de madera, y una abrazadera de cobre que lo rodea.</p>
+            </li>
+            <li>
+              <img src="../assets/img/stigma/fabricacion-4.jpg" alt="Soporte de acero con tapa circular fijado al muro" loading="lazy">
+              <h3>Montaje en el muro</h3>
+              <p>Un soporte de acero con tapa circular fija la lámpara al muro y oculta el paso de los cables.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section class="acto grid" id="funcion" data-indice="Resultado">
+      <header class="acto-cab revela">
+        <h2>Resultado</h2>
+      </header>
+      <div class="acto-cuerpo revela">
+        <figure class="fig  revela"><img src="../assets/img/stigma/exhibicion-1.jpg" alt="Stigma encendida en la exposición, de frente" loading="lazy" style="aspect-ratio:16/9"></figure><figure class="fig  revela"><img src="../assets/img/stigma/exhibicion-2.jpg" alt="Stigma encendida en la exposición, vista lateral" loading="lazy" style="aspect-ratio:16/9"></figure><figure class="fig  revela"><img src="../assets/img/stigma/final-2.jpg" alt="Stigma apagada: una pieza blanca y arrugada sobre el muro" loading="lazy" style="aspect-ratio:16/10"></figure>
+      </div>
+    </section>
+    <!-- EQUIPO DE DISEÑO -->
+    <section class="seccion ficha grid" id="ficha">
+      <dl class="revela" style="grid-column:1/8">
+        <dt>Equipo de diseño</dt><dd data-f="equipo"></dd>
+      </dl>
+    </section>
+
+    <!-- MÁS DETALLES: librillo completo para descargar (assets/doc/stigma-librillo.pdf) -->
+    <section class="acto grid" id="detalles">
+      <header class="acto-cab revela">
+        <h2>Más detalles del proyecto</h2>
+        <p class="pregunta">El librillo completo del proceso: material, antecedentes, referentes, propuestas y planimetría.</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <div class="visor-acciones">
+          <a class="btn btn--acc" href="../assets/doc/stigma-librillo.pdf" download="Stigma-librillo.pdf">Descargar librillo · PDF 3,5 MB ↓</a>
+        </div>
+      </div>
+    </section>
+
+
+    <nav class="p-siguiente" data-f="siguiente" aria-label="Siguiente proyecto"></nav>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/componentes/text-scramble.js"></script>
+  <script src="../js/componentes/text-effect.js"></script>
+  <script src="../js/componentes/spotlight.js"></script>
+  <script src="../js/componentes/cine.js"></script>
+  <script src="../js/componentes/card-hand.js"></script>
+  <script src="../js/componentes/tunel.js"></script>
+  <script src="../js/componentes/pasos.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

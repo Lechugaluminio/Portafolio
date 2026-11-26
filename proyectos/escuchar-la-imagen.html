@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Turbulencia armónica — Daniel</title>
+  <meta name="description" content="Turbulencia armónica">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<!--
+  PÁGINA DE PROYECTO · escuchar-la-imagen
+  El nombre, la descripción, los links y el video salen de js/data.js
+  (busca slug: "escuchar-la-imagen"). Aquí editas el relato: Efecto, Método, Ensayo,
+  Función y Notas. Las imágenes van en assets/img/escuchar-la-imagen/ con los nombres
+  que aparecen abajo; mientras no existan, verás un marcador con la ruta.
+-->
+<body data-root="../" data-page="escuchar-la-imagen" class="tema-digital">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <aside id="sidebar" class="sidebar"></aside>
+
+  <main id="contenido" class="main">
+
+    <header class="seccion p-cab p-cab--media grid">
+      <div class="p-cab-texto">
+        <h1 data-f="titulo">Turbulencia armónica</h1>
+        <p class="subtitulo" data-f="subtitulo"></p>
+        <p class="entradilla" data-f="resumen"></p>
+      </div>
+      <!-- video arriba, visible apenas carga la página; los botones van debajo -->
+      <div class="p-cab-media">
+          <figure class="video">
+            <!-- Video en assets/video/escuchar-la-imagen.mp4 -->
+            <video data-f="video" controls playsinline muted loop preload="metadata"></video>
+            <figcaption class="rotulo" style="margin-top:10px">Video · la plataforma leyendo tres videos de humo</figcaption>
+          </figure>
+        <div class="enlaces" data-f="enlaces"></div>
+      </div>
+    </header>
+
+
+    <!-- FICHA: los cinco elementos que pide la pauta -->
+    <section class="seccion ficha grid" id="ficha" data-indice="Ficha">
+      <dl class="revela">
+        <dt>Herramientas</dt><dd data-f="herramientas"></dd>
+      </dl>
+    </section>
+
+    <section class="acto grid" id="efecto" data-indice="El efecto">
+      <header class="acto-cab revela">
+        <h2>El efecto</h2>
+        <p class="pregunta">Qué ve y siente quien lo usa</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p class="grande">Una plataforma web para escuchar el movimiento del aire. Una pluma de humo, iluminada contra un fondo negro, se vuelve un coro: mientras sube ordenada canta una sola voz; cuando se rompe en remolinos, esa voz se abre en muchas.</p><p>Se elige uno de los videos de humo, uno propio o la cámara. La plataforma se calibra sola en tres segundos y empieza a cantar. A la derecha se lee el estado de la pluma en palabras: <em>aire quieto</em>, <em>pluma laminar</em>, <em>en quiebre</em>, <em>turbulenta</em> o <em>dispersa</em>.</p><figure class="fig fig--ancha revela"><img src="../assets/img/escuchar-la-imagen/portada.jpg" alt="Pluma de humo en quiebre con su lectura" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 01</span><span>Pluma en quiebre: la lectura de las siete bandas a la derecha</span></figcaption></figure>
+      </div>
+    </section>
+    <section class="acto grid" id="metodo" data-indice="El método">
+      <header class="acto-cab revela">
+        <h2>El método</h2>
+        <p class="pregunta">Cómo funciona por dentro</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p>La imagen se divide en siete bandas de altura. Quince veces por segundo se mide en cada una la <strong>densidad</strong> (cuánto humo hay), la <strong>turbulencia</strong> (cuánto se agita) y la <strong>dispersión</strong> (si es un hilo o se abrió en varios).</p><p>Cada banda canta un armónico de la misma fundamental: la densidad es el volumen, la dispersión suma voces (unísono, quinta, tercera, séptima), y la turbulencia abre la vocal de <em>u</em> a <em>a</em>, el brillo y el vibrato. Los estallidos suenan como golpes corales y el quiebre de la pluma, como un glissando ascendente.</p><div class="galeria"><figure class="fig  revela"><img src="../assets/img/escuchar-la-imagen/turbulenta.jpg" alt="Humo turbulento" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 02</span><span>Humo 4: la pluma se dispersa y el coro se abre</span></figcaption></figure><figure class="fig  revela"><img src="../assets/img/escuchar-la-imagen/laminar.jpg" alt="Pluma laminar" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 03</span><span>Pluma laminar: casi una sola voz</span></figcaption></figure></div>
+      </div>
+    </section>
+    <section class="acto grid" id="ensayo" data-indice="El ensayo">
+      <header class="acto-cab revela">
+        <h2>El ensayo</h2>
+        <p class="pregunta">Proceso, pruebas y errores</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p>Los videos los grabé con una vela tapada con un trozo de papel aluminio: limita el oxígeno de la llama y genera una pluma de humo constante. La iluminé con una luz LED difusa, detrás de la vela y un poco más abajo. En un video apliqué una compresa fría sobre el encuadre para ver si el aire frío cambiaba la subida del humo.</p><p>El coro se armó con once tramos de nueve grabaciones de uso libre de freesound.org, afinados a cada armónico.</p><figure class="fig  revela"><img src="../assets/img/escuchar-la-imagen/dispersa.jpg" alt="Pluma laminar en otro video" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 04</span><span>Humo 3 · laminar</span></figcaption></figure>
+      </div>
+    </section>
+    <section class="acto grid" id="notas" data-indice="Notas">
+      <header class="acto-cab revela">
+        <h2>Notas</h2>
+        <p class="pregunta">Lo que aprendí y lo que cambiaría</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p>Me parece interesante que al ver el humo se pueda percibir el movimiento del aire que lo rodea. Algunas mejoras posibles serían detectar mejor los remolinos, medir con más precisión la velocidad del humo y mejorar el set de grabación para tener más variedad en el flujo.</p><p>El sistema no escucha lo que pasa en profundidad: la cámara con la luz solo ve un corte del humo, y una vista cenital daría otra lectura. También se podría experimentar con el color de la llama, por ejemplo con una lámina de cobre, que la vuelve verde.</p>
+      </div>
+    </section>
+    <nav class="p-siguiente" data-f="siguiente" aria-label="Siguiente proyecto"></nav>
+    </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/componentes/text-scramble.js"></script>
+  <script src="../js/componentes/spotlight.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

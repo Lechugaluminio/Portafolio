@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pintura con luz — Daniel</title>
+  <meta name="description" content="Pintura con luz">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<!--
+  PÁGINA DE PROYECTO · pintura-con-luz
+  El nombre, la descripción, los links y el video salen de js/data.js
+  (busca slug: "pintura-con-luz"). Aquí editas el relato: Efecto, Método, Ensayo,
+  Función y Notas. Las imágenes van en assets/img/pintura-con-luz/ con los nombres
+  que aparecen abajo; mientras no existan, verás un marcador con la ruta.
+-->
+<body data-root="../" data-page="pintura-con-luz" class="tema-digital">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <aside id="sidebar" class="sidebar"></aside>
+
+  <main id="contenido" class="main">
+
+    <header class="seccion p-cab p-cab--media grid">
+      <div class="p-cab-texto">
+        <h1 data-f="titulo">Pintura con luz</h1>
+        <p class="subtitulo" data-f="subtitulo"></p>
+        <p class="entradilla" data-f="resumen"></p>
+      </div>
+      <!-- video arriba, visible apenas carga la página; los botones van debajo -->
+      <div class="p-cab-media">
+          <figure class="video">
+            <!-- Video en assets/video/pintura-con-luz.mp4 -->
+            <video data-f="video" controls playsinline muted loop preload="metadata"></video>
+            <figcaption class="rotulo" style="margin-top:10px">Video · captura de la app con cámara simulada</figcaption>
+          </figure>
+        <div class="enlaces" data-f="enlaces"></div>
+      </div>
+    </header>
+
+
+    <!-- FICHA: los cinco elementos que pide la pauta -->
+    <section class="seccion ficha grid" id="ficha" data-indice="Ficha">
+      <dl class="revela">
+        <dt>Herramientas</dt><dd data-f="herramientas"></dd>
+      </dl>
+    </section>
+
+    <section class="acto grid" id="efecto" data-indice="El efecto">
+      <header class="acto-cab revela">
+        <h2>El efecto</h2>
+        <p class="pregunta">Qué ve y siente quien lo usa</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p class="grande">Con una linterna o la luz del teléfono se dibuja en el aire. La cámara sigue el punto de luz y deja una estela de color sobre la imagen.</p><p>Si la luz se queda quieta tres segundos, la obra se guarda sola como imagen y el pincel cambia de color: amarillo, azul, rojo.</p><figure class="fig fig--ancha revela"><img src="../assets/img/pintura-con-luz/portada.jpg" alt="Espiral amarilla dibujada con luz" loading="lazy" style="aspect-ratio:704/528"><figcaption><span class="mono">fig. 01</span><span>Una espiral dibujada con la linterna · captura de la app con cámara simulada</span></figcaption></figure>
+      </div>
+    </section>
+    <section class="acto grid" id="metodo" data-indice="El método">
+      <header class="acto-cab revela">
+        <h2>El método</h2>
+        <p class="pregunta">Cómo funciona por dentro</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p>En cada cuadro el sistema busca el <strong>pico de brillo</strong> de la imagen: si supera el umbral de la linterna, ese punto es el pincel. No usa modelos de inteligencia artificial, solo la luz.</p><p>Al empezar, una calibración de cinco segundos registra los reflejos y luces fijas del lugar, como un mueble brillante o una lámpara, para que no se confundan con la linterna. Mientras la persona no dibuja, el sistema vuelve a calibrar y se adapta a los cambios de luz.</p><div class="galeria"><figure class="fig  revela"><img src="../assets/img/pintura-con-luz/calibracion.jpg" alt="Calibración de reflejos del fondo" loading="lazy" style="aspect-ratio:704/528"><figcaption><span class="mono">fig. 02</span><span>Calibración: se aíslan los reflejos fijos</span></figcaption></figure><figure class="fig  revela"><img src="../assets/img/pintura-con-luz/trazo.jpg" alt="Comienzo de un trazo amarillo" loading="lazy" style="aspect-ratio:704/528"><figcaption><span class="mono">fig. 03</span><span>El primer trazo · captura de la app con cámara simulada</span></figcaption></figure></div>
+      </div>
+    </section>
+    <section class="acto grid" id="funcion" data-indice="La función">
+      <header class="acto-cab revela">
+        <h2>La función</h2>
+        <p class="pregunta">El resultado, funcionando</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <div class="galeria"><figure class="fig  revela"><img src="../assets/img/pintura-con-luz/guardado.jpg" alt="Aviso de imagen guardada" loading="lazy" style="aspect-ratio:704/528"><figcaption><span class="mono">fig. 04</span><span>Tres segundos quieta: la imagen se guarda y el color cambia</span></figcaption></figure><figure class="fig  revela"><img src="../assets/img/pintura-con-luz/azul.jpg" alt="Trazo azul" loading="lazy" style="aspect-ratio:704/528"><figcaption><span class="mono">fig. 05</span><span>El siguiente trazo, en azul · captura de la app con cámara simulada</span></figcaption></figure></div><p>Las imágenes se guardan en 1080p y quedan en una galería para descargarlas.</p>
+      </div>
+    </section>
+    <section class="acto grid" id="notas" data-indice="Notas">
+      <header class="acto-cab revela">
+        <h2>Notas</h2>
+        <p class="pregunta">Lo que aprendí y lo que cambiaría</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p><span class="todo">Pendiente: qué aprendiste, qué fue difícil y qué cambiarías.</span></p>
+      </div>
+    </section>
+    <nav class="p-siguiente" data-f="siguiente" aria-label="Siguiente proyecto"></nav>
+    </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/componentes/text-scramble.js"></script>
+  <script src="../js/componentes/spotlight.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

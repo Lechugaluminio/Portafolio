@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calabozo por gestos — Daniel</title>
+  <meta name="description" content="Calabozo por gestos">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<!--
+  PÁGINA DE PROYECTO · gestos
+  El nombre, la descripción, los links y el video salen de js/data.js
+  (busca slug: "gestos"). Aquí editas el relato: Efecto, Método, Ensayo,
+  Función y Notas. Las imágenes van en assets/img/gestos/ con los nombres
+  que aparecen abajo; mientras no existan, verás un marcador con la ruta.
+-->
+<body data-root="../" data-page="gestos" class="tema-digital">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <aside id="sidebar" class="sidebar"></aside>
+
+  <main id="contenido" class="main">
+
+    <header class="seccion p-cab p-cab--media grid">
+      <div class="p-cab-texto">
+        <h1 data-f="titulo">Calabozo por gestos</h1>
+        <p class="subtitulo" data-f="subtitulo"></p>
+        <p class="entradilla" data-f="resumen"></p>
+      </div>
+      <!-- video arriba, visible apenas carga la página; los botones van debajo -->
+      <div class="p-cab-media">
+          <figure class="video">
+            <!-- Video en assets/video/gestos.mp4 -->
+            <video data-f="video" controls playsinline muted loop preload="metadata"></video>
+            <figcaption class="rotulo" style="margin-top:10px">Video · prueba de los seis gestos</figcaption>
+          </figure>
+        <div class="enlaces" data-f="enlaces"></div>
+      </div>
+    </header>
+
+
+    <!-- FICHA: los cinco elementos que pide la pauta -->
+    <section class="seccion ficha grid" id="ficha" data-indice="Ficha">
+      <dl class="revela">
+        <dt>Herramientas</dt><dd data-f="herramientas"></dd>
+      </dl>
+    </section>
+
+    <section class="acto grid" id="efecto" data-indice="El efecto">
+      <header class="acto-cab revela">
+        <h2>El efecto</h2>
+        <p class="pregunta">Qué ve y siente quien lo usa</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p class="grande">Frente a la cámara, cada gesto de la mano abre una puerta de un calabozo. Detrás de cada una hay algo distinto: una trampa, una araña, una hoguera, un callejón sin salida.</p><p>La pantalla se divide en dos: a la izquierda la cámara, en espejo; a la derecha, la sala donde está el personaje, con un texto que dice qué puerta se abrió. Cada sala se muestra unos segundos y el personaje vuelve a la sala principal.</p><figure class="fig fig--ancha revela"><img src="../assets/img/gestos/paz.jpg" alt="Signo de paz frente a la cámara y la sala de la araña" loading="lazy" style="aspect-ratio:1248/596"><figcaption><span class="mono">fig. 01</span><span>Signo de paz → segunda puerta: la sala de la araña</span></figcaption></figure>
+      </div>
+    </section>
+    <section class="acto grid" id="metodo" data-indice="El método">
+      <header class="acto-cab revela">
+        <h2>El método</h2>
+        <p class="pregunta">Cómo funciona por dentro</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p>MediaPipe Hand Landmarker encuentra hasta dos manos (21 puntos con profundidad) y Face Landmarker ubica la cara, que sirve para saber dónde está "sobre la cabeza". Para cada mano se calcula qué dedos están estirados, si las puntas están recogidas en un puño y hacia dónde apunta.</p><p>Un gesto tiene que mantenerse cinco fotogramas seguidos para contar, así la imagen no parpadea. La sala se muestra tres segundos y hay dos segundos de espera antes de repetir el mismo gesto.</p><ol class="lista-obs"><li>Dos manos sobre la cabeza → Praise the Sun</li><li>Índice apuntando a la cámara → el suelo colapsa</li><li>Signo de paz → la sala de la araña</li><li>Puño cerrado → una hoguera</li><li>Mano abierta hacia la derecha → puerta cerrada</li><li>Mano abierta hacia la izquierda → callejón sin salida</li></ol>
+      </div>
+    </section>
+    <section class="acto grid" id="ensayo" data-indice="El ensayo">
+      <header class="acto-cab revela">
+        <h2>El ensayo</h2>
+        <p class="pregunta">Proceso, pruebas y errores</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p>El proyecto parte del detector de memes de gatos del curso, que reconocía gestos con la webcam y respondía con una imagen. Se cambiaron los memes por las salas de un calabozo al estilo Dark Souls y se escribieron los gestos nuevos.</p><p>La mano izquierda y la derecha se terminaron decidiendo por la dirección en pantalla y no por la etiqueta de MediaPipe, que salía invertida porque el navegador analiza la imagen sin espejar.</p><div class="galeria"><figure class="fig  revela"><img src="../assets/img/gestos/izquierda.jpg" alt="Mano abierta hacia la izquierda y el callejón sin salida" loading="lazy" style="aspect-ratio:1248/596"><figcaption><span class="mono">fig. 02</span><span>Mano a la izquierda → callejón sin salida</span></figcaption></figure><figure class="fig  revela"><img src="../assets/img/gestos/puno.jpg" alt="Puño cerrado y la sala de la hoguera" loading="lazy" style="aspect-ratio:1248/596"><figcaption><span class="mono">fig. 03</span><span>Puño cerrado → una hoguera</span></figcaption></figure></div>
+      </div>
+    </section>
+    <section class="acto grid" id="funcion" data-indice="La función">
+      <header class="acto-cab revela">
+        <h2>La función</h2>
+        <p class="pregunta">El resultado, funcionando</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <figure class="fig  revela"><img src="../assets/img/gestos/derecha.jpg" alt="Mano abierta hacia la derecha y la puerta cerrada" loading="lazy" style="aspect-ratio:1248/596"><figcaption><span class="mono">fig. 04</span><span>Mano a la derecha → la puerta está cerrada</span></figcaption></figure><div class="galeria"><figure class="fig  revela"><img src="../assets/img/gestos/apuntar.jpg" alt="Índice apuntando a la cámara" loading="lazy" style="aspect-ratio:1248/596"><figcaption><span class="mono">fig. 05</span><span>Índice hacia la cámara</span></figcaption></figure><figure class="fig  revela"><img src="../assets/img/gestos/sala.jpg" alt="La sala principal" loading="lazy" style="aspect-ratio:1248/596"><figcaption><span class="mono">fig. 06</span><span>Sin gesto: la sala principal</span></figcaption></figure></div>
+      </div>
+    </section>
+    <section class="acto grid" id="notas" data-indice="Notas">
+      <header class="acto-cab revela">
+        <h2>Notas</h2>
+        <p class="pregunta">Lo que aprendí y lo que cambiaría</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p>Me parece muy interesante el potencial interactivo de MediaPipe, aunque tenga sus limitaciones para leer puntos que resultan superpuestos. Trabajar con IA salva muchas de las frustraciones de mi experiencia pasada intentando aprender a programar. Noto que la app funciona mejor si se usan gestos suficientemente diferentes entre sí para evitar lecturas equivocadas.</p>
+      </div>
+    </section>
+    <nav class="p-siguiente" data-f="siguiente" aria-label="Siguiente proyecto"></nav>
+    </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/componentes/text-scramble.js"></script>
+  <script src="../js/componentes/spotlight.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuevo proyecto — Daniel</title>
+  <meta name="description" content="Nuevo proyecto">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<!--
+  PÁGINA DE PROYECTO · SLUG
+  El nombre, la descripción, los links y el video salen de js/data.js
+  (busca slug: "SLUG"). Aquí editas el relato: Efecto, Método, Ensayo,
+  Función y Notas. Las imágenes van en assets/img/SLUG/ con los nombres
+  que aparecen abajo; mientras no existan, verás un marcador con la ruta.
+-->
+<body data-root="../" data-page="SLUG" class="tema-digital">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <aside id="sidebar" class="sidebar"></aside>
+
+  <main id="contenido" class="main">
+
+    <figure class="p-portada"><img data-f="portada" alt=""></figure>
+
+    <header class="seccion p-cab p-cab--media grid">
+      <div class="p-cab-texto">
+        <h1 data-f="titulo">Nuevo proyecto</h1>
+        <p class="subtitulo" data-f="subtitulo"></p>
+        <p class="entradilla" data-f="resumen"></p>
+      </div>
+      <!-- video arriba, visible apenas carga la página; los botones van debajo -->
+      <div class="p-cab-media">
+          <figure class="video">
+            <!-- Video local en assets/video/SLUG.mp4 (máx. ~50 MB para GitHub).
+                 Si prefieres YouTube/Vimeo, reemplaza el <video> por un <iframe>. -->
+            <video data-f="video" controls playsinline muted preload="metadata"></video>
+            <figcaption class="rotulo" style="margin-top:10px">Video · la experiencia funcionando</figcaption>
+          </figure>
+        <div class="enlaces" data-f="enlaces"></div>
+      </div>
+    </header>
+
+
+    <!-- FICHA: los cinco elementos que pide la pauta -->
+    <section class="seccion ficha grid" id="ficha" data-indice="Ficha">
+      <dl class="revela">
+        <dt>Herramientas</dt><dd data-f="herramientas"></dd>
+        <dt>Equipo</dt><dd data-f="equipo"></dd>
+        <dt>Docentes</dt><dd data-f="docentes"></dd>
+      </dl>
+    </section>
+
+    <section class="acto grid" id="efecto" data-indice="El efecto">
+      <header class="acto-cab revela">
+        <h2>El efecto</h2>
+        <p class="pregunta">Qué ve y siente quien lo usa</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p class="grande"><span class="todo">Describe la experiencia como si fuera el truco que ve el público: qué pasa, qué sorprende.</span></p>
+        
+      </div>
+    </section>
+    <section class="acto grid" id="metodo" data-indice="El método">
+      <header class="acto-cab revela">
+        <h2>El método</h2>
+        <p class="pregunta">Cómo funciona por dentro</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p><span class="todo">Explica el mecanismo: entradas, procesamiento y salidas. Un diagrama ayuda mucho aquí.</span></p>
+        <figure class="fig  revela"><img src="../assets/img/SLUG/diagrama.png" alt="Diagrama del mecanismo" loading="lazy" style="aspect-ratio:16/10"><figcaption><span class="mono">fig. 01</span><span>Diagrama del mecanismo</span></figcaption></figure>
+      </div>
+    </section>
+    <section class="acto grid" id="ensayo" data-indice="El ensayo">
+      <header class="acto-cab revela">
+        <h2>El ensayo</h2>
+        <p class="pregunta">Proceso, pruebas y errores</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p><span class="todo">Muestra el proceso: bocetos, pruebas, versiones descartadas y por qué.</span></p>
+        <div class="galeria"><figure class="fig fig--doble revela"><img src="../assets/img/SLUG/proceso-1.jpg" alt="Proceso" loading="lazy" style="aspect-ratio:16/10"><figcaption><span class="mono">fig. 02</span><span>Proceso</span></figcaption></figure><figure class="fig  revela"><img src="../assets/img/SLUG/proceso-2.jpg" alt="Prueba" loading="lazy" style="aspect-ratio:4/5"><figcaption><span class="mono">fig. 03</span><span>Prueba</span></figcaption></figure><figure class="fig  revela"><img src="../assets/img/SLUG/proceso-3.jpg" alt="Detalle" loading="lazy" style="aspect-ratio:4/5"><figcaption><span class="mono">fig. 04</span><span>Detalle</span></figcaption></figure></div>
+      </div>
+    </section>
+    <section class="acto grid" id="funcion" data-indice="La función">
+      <header class="acto-cab revela">
+        <h2>La función</h2>
+        <p class="pregunta">El resultado, funcionando</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p><span class="todo">Imágenes finales y el video. Deja que el trabajo hable.</span></p>
+        <figure class="fig  revela"><img src="../assets/img/SLUG/final-1.jpg" alt="Resultado final" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 05</span><span>Resultado final</span></figcaption></figure><figure class="fig  revela"><img src="../assets/img/SLUG/final-2.jpg" alt="Detalle / uso" loading="lazy" style="aspect-ratio:16/9"><figcaption><span class="mono">fig. 06</span><span>Detalle / uso</span></figcaption></figure>
+      </div>
+    </section>
+    <section class="acto grid" id="notas" data-indice="Notas">
+      <header class="acto-cab revela">
+        <h2>Notas</h2>
+        <p class="pregunta">Lo que aprendí y lo que cambiaría</p>
+      </header>
+      <div class="acto-cuerpo revela">
+        <p><span class="todo">Qué aprendiste, qué fue difícil y qué cambiarías.</span></p>
+        
+      </div>
+    </section>
+    <nav class="p-siguiente" data-f="siguiente" aria-label="Siguiente proyecto"></nav>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/componentes/text-scramble.js"></script>
+  <script src="../js/componentes/spotlight.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
