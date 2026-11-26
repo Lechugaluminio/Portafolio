@@ -150,15 +150,17 @@ TODO — explicar con mis palabras.
 
 ### Principales aprendizajes
 
-<!-- ¿Qué sabes hacer hoy que no sabías en marzo? -->
+Aprendí sobre los distintos tipos de código: HTML corre en el navegador y puede guardar cosas localmente; Python es de los lenguajes más antiguos y corre localmente en el PC con lanzadores como PowerShell o VS Code. Los protocolos MQTT guían interacciones entre dispositivos por medio de internet, usando un broker como intermediario.
 
 ### Desafíos y cómo los resolví
 
-<!-- Elige dos o tres momentos concretos: qué falló, qué probaste, qué funcionó. -->
+Este semestre aprendí a hacer vibe coding. Al principio fue desafiante porque no vengo de diseño gráfico y no entendía mucho, pero perseveré. En parte traía un bagaje de cuando intenté aprender a programar a partir de un curso en internet y me pareció frustrante, porque no lograba entender por qué las cosas no resultaban. Con el uso de IA esas frustraciones se superan y siento que puedo hacer cosas que antes quería, pero no sabía cómo.
 
 ### Uso de IA durante el semestre
 
-<!-- Para qué la usaste, en qué proyectos, qué hiciste tú y qué revisaste o cambiaste de lo que te entregó. -->
+Aprendí sobre las limitaciones de la IA: sabe mucho, pero por diseño tiende a lo genérico, por lo que no puede suplir la toma de decisiones creativas. La IA es un excelente complemento para alguien que ya tiene expertise en un campo o sabe claramente lo que quiere lograr. Ya he aplicado los conocimientos de este curso en mi trabajo y en el ámbito personal, y tengo varias ideas más que quiero explorar.
+
+Al principio usaba Antigravity y me topaba constantemente con el límite de uso; luego compré la suscripción de Claude y todo empezó a salir mejor.
 
 ---
 
