@@ -2,8 +2,8 @@
 
 > Muebles y experiencias digitales que esconden un mecanismo.
 
-**Sitio publicado:** https://lechugaluminio.github.io/
-**Repositorio:** https://github.com/Lechugaluminio/lechugaluminio.github.io
+**Sitio publicado:** https://lechugaluminio.github.io/Portafolio/
+**Repositorio:** https://github.com/Lechugaluminio/Portafolio
 
 Portafolio personal hecho como examen del curso: una web que reúne los proyectos del semestre (gesto, imagen, sonido y tacto) y proyectos de objetos y muebles fuera del curso. Cada proyecto tiene su propia página de scroll largo.
 

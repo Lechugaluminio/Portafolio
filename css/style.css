@@ -1038,3 +1038,21 @@ em { font-style: italic; }
 .ascenso--quieto .ascenso-escena { position: static; height: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gut); padding: 64px var(--pad); }
 .ascenso--quieto .ascenso-titulo { position: static; grid-column: 1 / -1; margin-bottom: 24px; }
 .ascenso--quieto .ascenso-foto { position: static; width: auto; visibility: visible; }
+
+/* ---------- Pantalla angosta (celular) ---------- */
+@media (max-width: 600px) {
+  /* contacto: etiqueta arriba, valor y botón en la misma fila */
+  .contacto-banda .dato { grid-template-columns: minmax(0, 1fr) auto; row-gap: 2px; padding: 10px 0 12px; }
+  .contacto-banda .dato .rotulo { grid-column: 1 / -1; }
+  .contacto-banda .dato .valor { text-align: left; }
+  /* observaciones fijas: letra un poco menor para que todo quepa en pantalla */
+  .obs-fijo .lista-obs li { font-size: 17px; padding: 10px 0; }
+  .obs-fijo:not(.te-fijo), .obs-fijo .te-fijo-escena { grid-template-columns: minmax(0, 1fr) 24%; column-gap: 12px; }
+  .obs-iconos { padding-top: 1.5em; }
+  /* ascenso: fotos más grandes, una o dos a la vez, sin salirse por el borde */
+  .ascenso { height: 760svh; }
+  .ascenso-foto {
+    width: calc(min(var(--w) * 2.2, 86) * 1%);
+    left: calc(min(var(--x) * .8, 100 - min(var(--w) * 2.2, 86) - 4) * 1%);
+  }
+}

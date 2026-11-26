@@ -28,9 +28,13 @@
       f, inicio: parseFloat(f.dataset.inicio || 0), vel: parseFloat(f.dataset.vel || 1)
     }));
     let pendiente = false;
+    // en pantalla angosta cada foto cruza más rápido para que no se amontonen
+    const angosta = matchMedia("(max-width: 600px)");
+    let dur = 0.4;
 
     function pintar() {
       pendiente = false;
+      dur = angosta.matches ? 0.2 : 0.4;
       const r = sec.getBoundingClientRect(), H = escena.clientHeight;
       const recorrido = r.height - H;
       const p = recorrido > 0 ? clamp(-r.top / recorrido, 0, 1) : 0;
@@ -38,7 +42,7 @@
       titulo.style.opacity = (1 - 0.55 * clamp((p - 0.12) / 0.2, 0, 1) * clamp((0.95 - p) / 0.1, 0, 1)).toFixed(3);
       fotos.forEach(({ f, inicio, vel }) => {
         const h = f.offsetHeight;
-        const t = (p - inicio) * vel / 0.4;            // 0 → entra por abajo · 1 → sale por arriba
+        const t = (p - inicio) * vel / dur;           // 0 → entra por abajo · 1 → sale por arriba
         const y = H + 20 - t * (H + h + 40);
         f.style.transform = `translate3d(0, ${y.toFixed(1)}px, 0)`;
         f.style.visibility = t < -0.02 || t > 1.02 ? "hidden" : "visible";
